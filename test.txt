@@ -1,4 +1,4 @@
-vvce
-cse
-computer
-science
+print("vvce")
+print("cse")
+print("computer")
+print("science")
